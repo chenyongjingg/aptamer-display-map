@@ -1,0 +1,30 @@
+{
+  "title": "aptamer-display-map: data and code for a scoping review of aptamer display on DNA nanostructures",
+  "upload_type": "dataset",
+  "description": "Screening decisions, extraction table, numeric fact register and analysis code for a scoping review of aptamer display parameters (valency, spacing, linker, size) on DNA nanostructures and their pharmacological readouts. Includes the figure-generation and consistency-check scripts used in the review.",
+  "creators": [
+    {
+      "name": "Xue, Ziying",
+      "affiliation": "People's Public Security University of China"
+    },
+    {
+      "name": "Chen, Yongjin",
+      "affiliation": "People's Public Security University of China"
+    },
+    {
+      "name": "Zhu, Songze",
+      "affiliation": "People's Public Security University of China"
+    }
+  ],
+  "keywords": [
+    "aptamer",
+    "DNA nanostructure",
+    "ligand spacing",
+    "valency",
+    "systematic map",
+    "scoping review",
+    "cancer therapy"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

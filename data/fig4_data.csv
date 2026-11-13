@@ -1,0 +1,17 @@
+construct,abs_k,abs_n,ft_k,ft_n
+Valency / multivalency,22,82,10,20
+Ligand spacing,2,82,5,20
+Linker / spacer,0,82,5,20
+Size (nm),8,82,20,20
+Kd,0,82,4,20
+Cellular uptake / binding,31,82,8,20
+Fold-change values,8,82,8,20
+%ID/g,0,82,2,20
+Half-life / clearance,4,82,5,20
+Biodistribution,7,82,11,20
+Serum stability,22,82,6,20
+Tumour inhibition (any),5,82,8,20
+  … numeric %,3,82,2,20
+Immunostimulation,4,82,9,20
+Comparator arm,20,82,8,20
+Computational method,2,82,1,20

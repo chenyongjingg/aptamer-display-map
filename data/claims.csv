@@ -1,0 +1,8 @@
+claim_id,section,sentence,evidence_class,fact_id,source_doi,effect_value
+C1,abstract;intro,"in six of the eight, the highest-valency construct was not the best one",R,F25,,6 of 8
+C2,abstract;intro,an apparent Kd of 283 nM against 145 nM,R,F18,10.3390/molecules26041067,283 vs 145 nM
+C3,abstract;intro,"none reported a dissociation constant, a linker parameter, or a normalized tumour accumulation",G,F03,,0 of 82
+C4,results,"those quantities appeared in 4, 2 and 5 respectively",G,F04,,"4, 2, 5 of 20"
+C5,results,Tumour growth inhibition was discussed in 8 of 20 full texts but stated as a comparable percentage in none,G,F10,,8 of 20; 0 of 20
+C6,results,one computational-experimental pairing in twenty full texts,T,F24,10.3390/pharmaceutics13101671,1 of 20
+C7,abstract;intro,"a tetrahedral construct with one SL2B aptamer inhibited HT-29 cell growth by ~84%, while the two- and three-aptamer versions inhibited by ~40% and ~20%",R,F26,10.2147/ijn.s132929,84 vs 40 vs 20

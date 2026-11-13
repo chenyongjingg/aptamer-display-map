@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the review and this repository."
+title: "aptamer-display-map: data and code for a scoping review of aptamer display on DNA nanostructures"
+authors:
+  - family-names: Xue
+    given-names: Ziying
+    affiliation: "People's Public Security University of China, Beijing 100038, China"
+  - family-names: Chen
+    given-names: Yongjin
+    affiliation: "People's Public Security University of China, Beijing 100038, China"
+  - family-names: Zhu
+    given-names: Songze
+    affiliation: "People's Public Security University of China, Beijing 100038, China"
+version: 1.0.0
+date-released: 2026-11-13
+license: MIT

@@ -1,0 +1,39 @@
+key,doi,title,authors,year,journal,volume,page,type
+SELEX_Ellington,10.1038/346818a0,In vitro selection of RNA molecules that bind specific ligands,"Ellington AD, Szostak JW",1990,Nature,346,818-822,journal-article
+SELEX_Tuerk,10.1126/science.2200121,Systematic Evolution of Ligands by Exponential Enrichment: RNA Ligands to Bacteriophage T4 DNA Polymerase,"Tuerk C, Gold L",1990,Science,249,505-510,journal-article
+Seeman1982,10.1016/0022-5193(82)90002-9,Nucleic acid junctions and lattices,Seeman NC,1982,Journal of Theoretical Biology,99,237-247,journal-article
+Rothemund2006,10.1038/nature04586,Folding DNA to create nanoscale shapes and patterns,Rothemund PWK,2006,Nature,440,297-302,journal-article
+Goodman2005,10.1126/science.1120367,Rapid Chiral Assembly of Rigid DNA Building Blocks for Molecular Nanofabrication,"Goodman RP, Schaap IAT, Tardin CF, Erben CM, Berry RM, Schmidt CF",2005,Science,310,1661-1665,journal-article
+Douglas2012,10.1126/science.1214081,A Logic-Gated Nanorobot for Targeted Transport of Molecular Payloads,"Douglas SM, Bachelet I, Church GM",2012,Science,335,831-834,journal-article
+caDNAno,10.1093/nar/gkp436,Rapid prototyping of 3D DNA-origami shapes with caDNAno,"Douglas SM, Marblestone AH, Teerapittayanon S, Vazquez A, Church GM, Shih WM",2009,Nucleic Acids Research,37,5001-5006,journal-article
+oxDNA,10.1063/1.4754132,Sequence-dependent thermodynamics of a coarse-grained DNA model,"Šulc P, Romano F, Ouldridge TE, Rovigatti L, Doye JPK, Louis AA",2012,The Journal of Chemical Physics,137,,journal-article
+NUPACK,10.1002/jcc.21596,NUPACK: Analysis and design of nucleic acid systems,"Zadeh JN, Steenberg CD, Bois JS, Wolfe BR, Pierce MB, Khan AR",2010,Journal of Computational Chemistry,32,170-173,journal-article
+Mfold,10.1093/nar/gkg595,Mfold web server for nucleic acid folding and hybridization prediction,Zuker M,2003,Nucleic Acids Research,31,3406-3415,journal-article
+CanDo,10.1093/nar/gkr1173,Quantitative prediction of 3D solution shape and flexibility of nucleic acid nanostructures,"Kim DN, Kilchherr F, Dietz H, Bathe M",2011,Nucleic Acids Research,40,2862-2868,journal-article
+PRISMAScR,10.7326/m18-0850,PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,"Tricco AC, Lillie E, Zarin W, O'Brien KK, Colquhoun H, Levac D",2018,Annals of Internal Medicine,169,467-473,journal-article
+MIRIBEL,10.1038/s41565-018-0246-4,Minimum information reporting in bio–nano experimental literature,"Faria M, Björnmalm M, Thurecht KJ, Kent SJ, Parton RG, Kavallaris M",2018,Nature Nanotechnology,13,777-785,journal-article
+ZhouRossi,10.1038/nrd.2016.199,Aptamers as targeted therapeutics: current potential and challenges,"Zhou J, Rossi J",2016,Nature Reviews Drug Discovery,16,181-202,journal-article
+REF_chen,10.3389/fphar.2026.1987479,Engineering aptamer-based therapeutics for precision cancer immunotherapy: from molecular targeting to clinical applications,"Azhar MA, Ahmed S, Altuhami A, Shabab M, Assiri AM, Broering DC",2026,Frontiers in Pharmacology,17,,journal-article
+S113,10.1093/nar/gkaa683,Extracellular vesicles engineered with valency-controlled DNA nanostructures deliver CRISPR/Cas9 system for gene therapy,"Zhuang J, Tan J, Wu C, Zhang J, Liu T, Fan C",2020,Nucleic Acids Research,48,8870-8882,journal-article
+S14,10.1021/jacsau.5c00474,Programmable Comodification of DNA Soccer Framework with Fluorocarbon and Aptamer for Efficient siRNA Delivery,"Zhao L, Lin X, Ge N, Kuo M, Wang S, Shi Q",2025,JACS Au,5,3408-3416,journal-article
+S23,10.1021/acsnano.5c07581,Multivalent DNA Origami Enables Single-Molecule Dissection of Integrin αvβ6–Receptor Tyrosine Kinase Crosstalk in Cancer Biology,"Zheng T, Rigby LG, Marshall JF, Palma M",2025,ACS Nano,19,31467-31480,journal-article
+S51,10.1002/advs.78719,Ligand‐Ratio–Tuned DNA Nanocarriers Overcome Bladder Barriers for Ultralow‐Dose Intravesical Therapy,"Liu D, Chen X, Bao H, Xia Q, Huang G, Yang Y",2026,Advanced Science,,,journal-article
+S24,10.1002/advs.202506827,Engineering DNA Origami Captors for TGFβ1 Sequestration to Enhance Tumor Immune Modulation and Therapy,"Chen X, Liu D, Jin J, Yao H, Sheng Y, Liu Y",2025,Advanced Science,12,,journal-article
+S50,10.3389/fgene.2023.1170260,Computable structured aptamer for targeted treatment of ovarian cancer,"Ruan L, Han L, Li X, Chen X, Sun G, Wang X",2023,Frontiers in Genetics,14,,journal-article
+S187,10.2147/ijn.s132929,SL2B aptamer and folic acid dual-targeting DNA nanostructures for synergic biological effect with chemotherapy to combat colorectal cancer,"Sun P, Zhang N, Tang Y, Yang Y, Chu X, Zhao Y",2017,International Journal of Nanomedicine,Volume 12,2657-2672,journal-article
+S81,10.3390/molecules26041067,Novel Complex of PD-L1 Aptamer and Holliday Junction Enhances Antitumor Efficacy in Vivo,"Li T, Yao F, An Y, Li X, Duan J, Yang XD",2021,Molecules,26,1067,journal-article
+S137,10.3390/pharmaceutics13101671,AS1411 Aptamer Linked to DNA Nanostructures Diverts Its Traffic Inside Cancer Cells and Improves Its Therapeutic Efficacy,"Vindigni G, Raniolo S, Iacovelli F, Unida V, Stolfi C, Desideri A",2021,Pharmaceutics,13,1671,journal-article
+S0,10.1038/s41467-026-75300-5,Membrane-anchored DNA nanodevice with allosteric aptamer arms enables parallel probing and on-site drug delivery,"Zhang M, Cheng Y, Chen N, Huang W, Lan L, Yuan Y",2026,Nature Communications,17,,journal-article
+S108,10.1039/c8ra04589e,Site-specific anchoring aptamer C2NP on DNA origami nanostructures for cancer treatment,"Sun P, Zhang N, Tang Y, Yang Y, Zhou J, Zhao Y",2018,RSC Advances,8,26300-26308,journal-article
+S110,10.1039/d2sc02858a,A stimulus-responsive hexahedron DNA framework facilitates targeted and direct delivery of native anticancer proteins into cancer cells,"Zhou W, Yang F, Li S, Yuan R, Xiang Y",2022,Chemical Science,13,11132-11139,journal-article
+S146,10.1111/cpr.12511,"Aptamer‐targeted
+                    <scp>DNA</scp>
+                    nanostructures with doxorubicin to treat protein tyrosine kinase 7‐positive tumours","Liu M, Ma W, Li Q, Zhao D, Shao X, Huang Q",2018,Cell Proliferation,52,,journal-article
+S154,10.1111/jcmm.14127,Targeting nucleolin to obstruct vasculature feeding with an intelligent DNA nanorobot,"Li H, Liu J, Gu H",2018,Journal of Cellular and Molecular Medicine,23,2248-2250,journal-article
+S171,10.2147/ijn.s225142,&lt;p&gt;Synergistic Treatment of Tumor by Targeted Biotherapy and Chemotherapy via Site-Specific Anchoring of Aptamers on DNA Nanotubes&lt;/p&gt;,"Chen R, Sun P, Chu X, Pu X, Yang Y, Zhang N",2020,International Journal of Nanomedicine,Volume 15,1309-1320,journal-article
+S178,10.1021/mp500047b,"Aptamer-Targeted DNA Nanostructures for Therapeutic
+Delivery","Charoenphol P, Bermudez H",2014,Molecular Pharmaceutics,11,1721-1725,journal-article
+S295,10.1016/j.mtbio.2024.101318,An intelligent poly aptamer-encoded DNA nanoclew for tumor site activated mitochondria-targeted photodynamic therapy and MR imaging,"Chen M, Xu H, Chang P, Li X, Liu S, Xu L",2024,Materials Today Bio,29,101318,journal-article
+S78,10.1186/s12951-022-01701-5,Self-assembly of DNA nanostructure containing cell-specific aptamer as a precise drug delivery system for cancer therapy in non-small cell lung cancer,"Wang N, Yu C, Xu T, Yao D, Zhu L, Shen Z",2022,Journal of Nanobiotechnology,20,,journal-article
+S89,10.1186/s12951-023-01953-9,NIR/pH-triggered aptamer-functionalized DNA origami nanovehicle for imaging-guided chemo-phototherapy,"Li M, Yang G, Zheng Y, Lv J, Zhou W, Zhang H",2023,Journal of Nanobiotechnology,21,,journal-article
+S98,10.1093/rb/rbac032,Gold nanorods/tetrahedral DNA composites for chemo-photothermal therapy,"He Z, Wang Q, Zhang N, Yan J, Li L, Cao J",2022,Regenerative Biomaterials,9,,journal-article

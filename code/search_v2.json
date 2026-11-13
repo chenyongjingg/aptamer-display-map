@@ -1,0 +1,66 @@
+{
+  "version": "v2.1",
+  "frozen_at": "2026-11-13",
+  "note": "S1-S4 沿用 v5；S5/S6 为 v6 新增（对齐专刊关键词 AI-driven drug discovery / clinical translation）。冻结后改动须版本号+1 并全量重跑去重与筛选。",
+  "axes": [
+    {
+      "id": "S1",
+      "label": "core: aptamer x DNA nanostructure x cancer",
+      "pubmed": "(\"aptamer\"[tiab] OR \"aptamers\"[tiab] OR \"nucleic acid ligand\"[tiab] OR \"nucleic acid ligands\"[tiab]) AND (\"DNA nanostructure\"[tiab] OR \"DNA nanostructures\"[tiab] OR \"DNA origami\"[tiab] OR \"tetrahedral DNA\"[tiab] OR \"DNA framework\"[tiab] OR \"DNA frameworks\"[tiab] OR \"DNA tile\"[tiab] OR \"DNA tiles\"[tiab] OR \"DNA polyhedra\"[tiab] OR \"DNA polyhedron\"[tiab]) AND (cancer[tiab] OR cancers[tiab] OR tumor[tiab] OR tumors[tiab] OR tumour[tiab] OR tumours[tiab] OR oncology[tiab] OR oncologic[tiab])",
+      "epmc": "(TITLE_ABS:\"aptamer\" OR TITLE_ABS:\"aptamers\" OR TITLE_ABS:\"nucleic acid ligand\" OR TITLE_ABS:\"nucleic acid ligands\") AND (TITLE_ABS:\"DNA nanostructure\" OR TITLE_ABS:\"DNA nanostructures\" OR TITLE_ABS:\"DNA origami\" OR TITLE_ABS:\"tetrahedral DNA\" OR TITLE_ABS:\"DNA framework\" OR TITLE_ABS:\"DNA frameworks\" OR TITLE_ABS:\"DNA tile\" OR TITLE_ABS:\"DNA tiles\" OR TITLE_ABS:\"DNA polyhedra\" OR TITLE_ABS:\"DNA polyhedron\") AND (TITLE_ABS:cancer OR TITLE_ABS:cancers OR TITLE_ABS:tumor OR TITLE_ABS:tumors OR TITLE_ABS:tumour OR TITLE_ABS:oncology)",
+      "openalex": "(\"aptamer\" OR \"aptamers\" OR \"nucleic acid ligand\") AND (\"DNA nanostructure\" OR \"DNA nanostructures\" OR \"DNA origami\" OR \"tetrahedral DNA\" OR \"DNA framework\" OR \"DNA tile\" OR \"DNA polyhedra\") AND (cancer OR tumor OR tumour OR oncology)"
+    },
+    {
+      "id": "S2",
+      "label": "display parameters",
+      "pubmed": "(\"aptamer\"[tiab] OR \"aptamers\"[tiab] OR \"nucleic acid ligand\"[tiab] OR \"nucleic acid ligands\"[tiab]) AND (\"DNA nanostructure\"[tiab] OR \"DNA nanostructures\"[tiab] OR \"DNA origami\"[tiab] OR \"tetrahedral DNA\"[tiab] OR \"DNA framework\"[tiab] OR \"DNA frameworks\"[tiab] OR \"DNA tile\"[tiab] OR \"DNA tiles\"[tiab] OR \"DNA polyhedra\"[tiab] OR \"DNA polyhedron\"[tiab]) AND (cancer[tiab] OR cancers[tiab] OR tumor[tiab] OR tumors[tiab] OR tumour[tiab] OR tumours[tiab] OR oncology[tiab] OR oncologic[tiab]) AND (valency[tiab] OR multivalency[tiab] OR multivalent[tiab] OR \"ligand spacing\"[tiab] OR \"ligand density\"[tiab] OR orientation[tiab] OR linker[tiab] OR linkers[tiab] OR spacer[tiab] OR spacers[tiab] OR nanospacing[tiab])",
+      "epmc": "(TITLE_ABS:\"aptamer\" OR TITLE_ABS:\"aptamers\" OR TITLE_ABS:\"nucleic acid ligand\") AND (TITLE_ABS:\"DNA nanostructure\" OR TITLE_ABS:\"DNA nanostructures\" OR TITLE_ABS:\"DNA origami\" OR TITLE_ABS:\"tetrahedral DNA\" OR TITLE_ABS:\"DNA framework\" OR TITLE_ABS:\"DNA tile\" OR TITLE_ABS:\"DNA polyhedra\") AND (TITLE_ABS:cancer OR TITLE_ABS:tumor OR TITLE_ABS:tumour OR TITLE_ABS:oncology) AND (TITLE_ABS:valency OR TITLE_ABS:multivalency OR TITLE_ABS:multivalent OR TITLE_ABS:\"ligand spacing\" OR TITLE_ABS:\"ligand density\" OR TITLE_ABS:orientation OR TITLE_ABS:linker OR TITLE_ABS:linkers OR TITLE_ABS:spacer OR TITLE_ABS:spacers OR TITLE_ABS:nanospacing)",
+      "openalex": "(\"aptamer\" OR \"nucleic acid ligand\") AND (\"DNA nanostructure\" OR \"DNA origami\" OR \"tetrahedral DNA\" OR \"DNA framework\" OR \"DNA tile\" OR \"DNA polyhedra\") AND (cancer OR tumor OR oncology) AND (valence OR multivalency OR multivalent OR \"ligand spacing\" OR \"ligand density\" OR orientation OR linker OR spacer OR nanospacing)"
+    },
+    {
+      "id": "S3",
+      "label": "computational / rational design",
+      "pubmed": "(\"aptamer\"[tiab] OR \"aptamers\"[tiab] OR \"nucleic acid ligand\"[tiab] OR \"nucleic acid ligands\"[tiab]) AND (\"DNA nanostructure\"[tiab] OR \"DNA nanostructures\"[tiab] OR \"DNA origami\"[tiab] OR \"tetrahedral DNA\"[tiab] OR \"DNA framework\"[tiab] OR \"DNA frameworks\"[tiab] OR \"DNA tile\"[tiab] OR \"DNA tiles\"[tiab] OR \"DNA polyhedra\"[tiab] OR \"DNA polyhedron\"[tiab]) AND (cancer[tiab] OR cancers[tiab] OR tumor[tiab] OR tumors[tiab] OR tumour[tiab] OR tumours[tiab] OR oncology[tiab] OR oncologic[tiab]) AND (\"molecular dynamics\"[tiab] OR \"coarse-grained\"[tiab] OR \"coarse grained\"[tiab] OR oxDNA[tiab] OR \"machine learning\"[tiab] OR \"deep learning\"[tiab] OR \"in silico\"[tiab] OR \"structure prediction\"[tiab] OR \"computational design\"[tiab] OR \"rational design\"[tiab])",
+      "epmc": "(TITLE_ABS:\"aptamer\" OR TITLE_ABS:\"aptamers\" OR TITLE_ABS:\"nucleic acid ligand\") AND (TITLE_ABS:\"DNA nanostructure\" OR TITLE_ABS:\"DNA nanostructures\" OR TITLE_ABS:\"DNA origami\" OR TITLE_ABS:\"tetrahedral DNA\" OR TITLE_ABS:\"DNA framework\" OR TITLE_ABS:\"DNA tile\" OR TITLE_ABS:\"DNA polyhedra\") AND (TITLE_ABS:cancer OR TITLE_ABS:tumor OR TITLE_ABS:tumour OR TITLE_ABS:oncology) AND (TITLE_ABS:\"molecular dynamics\" OR TITLE_ABS:\"coarse-grained\" OR TITLE_ABS:oxDNA OR TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"in silico\" OR TITLE_ABS:\"structure prediction\" OR TITLE_ABS:\"computational design\" OR TITLE_ABS:\"rational design\")",
+      "openalex": "(\"aptamer\" OR \"nucleic acid ligand\") AND (\"DNA nanostructure\" OR \"DNA origami\" OR \"tetrahedral DNA\" OR \"DNA framework\" OR \"DNA tile\" OR \"DNA polyhedra\") AND (cancer OR tumor OR oncology) AND (\"molecular dynamics\" OR \"coarse-grained\" OR oxDNA OR \"machine learning\" OR \"deep learning\" OR \"in silico\" OR \"structure prediction\" OR \"computational design\" OR \"rational design\")"
+    },
+    {
+      "id": "S4",
+      "label": "pharmacological readouts",
+      "pubmed": "(\"aptamer\"[tiab] OR \"aptamers\"[tiab] OR \"nucleic acid ligand\"[tiab] OR \"nucleic acid ligands\"[tiab]) AND (\"DNA nanostructure\"[tiab] OR \"DNA nanostructures\"[tiab] OR \"DNA origami\"[tiab] OR \"tetrahedral DNA\"[tiab] OR \"DNA framework\"[tiab] OR \"DNA frameworks\"[tiab] OR \"DNA tile\"[tiab] OR \"DNA tiles\"[tiab] OR \"DNA polyhedra\"[tiab] OR \"DNA polyhedron\"[tiab]) AND (cancer[tiab] OR cancers[tiab] OR tumor[tiab] OR tumors[tiab] OR tumour[tiab] OR tumours[tiab] OR oncology[tiab] OR oncologic[tiab]) AND (pharmacokinetics[tiab] OR pharmacokinetic[tiab] OR biodistribution[tiab] OR \"half-life\"[tiab] OR \"tumor accumulation\"[tiab] OR \"cellular uptake\"[tiab] OR immunogenicity[tiab])",
+      "epmc": "(TITLE_ABS:\"aptamer\" OR TITLE_ABS:\"aptamers\" OR TITLE_ABS:\"nucleic acid ligand\") AND (TITLE_ABS:\"DNA nanostructure\" OR TITLE_ABS:\"DNA origami\" OR TITLE_ABS:\"tetrahedral DNA\" OR TITLE_ABS:\"DNA framework\" OR TITLE_ABS:\"DNA tile\" OR TITLE_ABS:\"DNA polyhedra\") AND (TITLE_ABS:cancer OR TITLE_ABS:tumor OR TITLE_ABS:tumour OR TITLE_ABS:oncology) AND (TITLE_ABS:pharmacokinetics OR TITLE_ABS:pharmacokinetic OR TITLE_ABS:biodistribution OR TITLE_ABS:\"half-life\" OR TITLE_ABS:\"tumor accumulation\" OR TITLE_ABS:\"cellular uptake\" OR TITLE_ABS:immunogenicity)",
+      "openalex": "(\"aptamer\" OR \"nucleic acid ligand\") AND (\"DNA nanostructure\" OR \"DNA origami\" OR \"tetrahedral DNA\" OR \"DNA framework\" OR \"DNA tile\" OR \"DNA polyhedra\") AND (cancer OR tumor OR oncology) AND (pharmacokinetics OR biodistribution OR \"half-life\" OR \"tumor accumulation\" OR \"cellular uptake\" OR immunogenicity)"
+    },
+    {
+      "id": "S5",
+      "label": "AI axis (v6 new)",
+      "pubmed": "(\"aptamer\"[tiab] OR \"aptamers\"[tiab] OR \"nucleic acid ligand\"[tiab] OR \"nucleic acid ligands\"[tiab]) AND (\"DNA nanostructure\"[tiab] OR \"DNA nanostructures\"[tiab] OR \"DNA origami\"[tiab] OR \"tetrahedral DNA\"[tiab] OR \"DNA framework\"[tiab] OR \"DNA frameworks\"[tiab] OR \"DNA tile\"[tiab] OR \"DNA tiles\"[tiab] OR \"DNA polyhedra\"[tiab] OR \"DNA polyhedron\"[tiab]) AND (cancer[tiab] OR cancers[tiab] OR tumor[tiab] OR tumors[tiab] OR tumour[tiab] OR tumours[tiab] OR oncology[tiab] OR oncologic[tiab]) AND (\"AI-driven\"[tiab] OR \"artificial intelligence\"[tiab] OR generative[tiab] OR LLM[tiab] OR \"large language model\"[tiab] OR \"in silico screening\"[tiab] OR \"active learning\"[tiab])",
+      "epmc": "(TITLE_ABS:\"aptamer\" OR TITLE_ABS:\"aptamers\" OR TITLE_ABS:\"nucleic acid ligand\") AND (TITLE_ABS:\"DNA nanostructure\" OR TITLE_ABS:\"DNA origami\" OR TITLE_ABS:\"tetrahedral DNA\" OR TITLE_ABS:\"DNA framework\" OR TITLE_ABS:\"DNA tile\" OR TITLE_ABS:\"DNA polyhedra\") AND (TITLE_ABS:cancer OR TITLE_ABS:tumor OR TITLE_ABS:tumour OR TITLE_ABS:oncology) AND (TITLE_ABS:\"AI-driven\" OR TITLE_ABS:\"artificial intelligence\" OR TITLE_ABS:generative OR TITLE_ABS:LLM OR TITLE_ABS:\"large language model\" OR TITLE_ABS:\"in silico screening\" OR TITLE_ABS:\"active learning\")",
+      "openalex": "(\"aptamer\" OR \"nucleic acid ligand\") AND (\"DNA nanostructure\" OR \"DNA origami\" OR \"tetrahedral DNA\" OR \"DNA framework\" OR \"DNA tile\" OR \"DNA polyhedra\") AND (cancer OR tumor OR oncology) AND (\"artificial intelligence\" OR \"AI-driven\" OR generative OR \"large language model\" OR \"in silico screening\" OR \"active learning\")"
+    },
+    {
+      "id": "S6",
+      "label": "translation axis (v6 new)",
+      "pubmed": "(\"aptamer\"[tiab] OR \"aptamers\"[tiab] OR \"nucleic acid ligand\"[tiab] OR \"nucleic acid ligands\"[tiab]) AND (\"DNA nanostructure\"[tiab] OR \"DNA nanostructures\"[tiab] OR \"DNA origami\"[tiab] OR \"tetrahedral DNA\"[tiab] OR \"DNA framework\"[tiab] OR \"DNA frameworks\"[tiab] OR \"DNA tile\"[tiab] OR \"DNA tiles\"[tiab] OR \"DNA polyhedra\"[tiab] OR \"DNA polyhedron\"[tiab]) AND (cancer[tiab] OR cancers[tiab] OR tumor[tiab] OR tumors[tiab] OR tumour[tiab] OR tumours[tiab] OR oncology[tiab] OR oncologic[tiab]) AND (\"clinical translation\"[tiab] OR \"first-in-human\"[tiab] OR dose[tiab] OR \"therapeutic window\"[tiab] OR GMP[tiab] OR regulatory[tiab] OR IND[tiab])",
+      "epmc": "(TITLE_ABS:\"aptamer\" OR TITLE_ABS:\"aptamers\" OR TITLE_ABS:\"nucleic acid ligand\") AND (TITLE_ABS:\"DNA nanostructure\" OR TITLE_ABS:\"DNA origami\" OR TITLE_ABS:\"tetrahedral DNA\" OR TITLE_ABS:\"DNA framework\" OR TITLE_ABS:\"DNA tile\" OR TITLE_ABS:\"DNA polyhedra\") AND (TITLE_ABS:cancer OR TITLE_ABS:tumor OR TITLE_ABS:tumour OR TITLE_ABS:oncology) AND (TITLE_ABS:\"clinical translation\" OR TITLE_ABS:\"first-in-human\" OR TITLE_ABS:dose OR TITLE_ABS:\"therapeutic window\" OR TITLE_ABS:GMP OR TITLE_ABS:regulatory)",
+      "openalex": "(\"aptamer\" OR \"nucleic acid ligand\") AND (\"DNA nanostructure\" OR \"DNA origami\" OR \"tetrahedral DNA\" OR \"DNA framework\" OR \"DNA tile\" OR \"DNA polyhedra\") AND (cancer OR tumor OR oncology) AND (\"clinical translation\" OR \"first-in-human\" OR \"therapeutic window\" OR GMP OR regulatory)"
+    }
+  ],
+  "change_log": [
+    {
+      "version": "v2",
+      "note": "S1–S4 冻结；S5/S6 新增"
+    },
+    {
+      "version": "v2.1",
+      "date": "2026-11-13",
+      "change": "Europe PMC 检索域由默认（含全文）改为 TITLE_ABS",
+      "reason": "全文检索使分母与 PubMed[tiab]/OpenAlex title_and_abstract 不可比：S1 实测 EPMC=2204 vs PubMed=216。分母不可比会直接污染 PRISMA 计数与纳入率。",
+      "measured": {
+        "S1_pubmed": 216,
+        "S1_epmc_default_field": 2204,
+        "S1_openalex": 288
+      }
+    }
+  ]
+}

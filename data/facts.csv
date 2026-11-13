@@ -1,0 +1,51 @@
+fact_id,value,what,denominator,source_file,note
+F01,8,valency-varying studies,20,analysis/EVIDENCE_MAP.md,valency or density varied with outcome
+F02,4,interior-optimum studies,6,analysis/EVIDENCE_MAP.md,interior-optimum direction (of the 8)
+F03,0,abstracts reporting Kd,82,analysis/abstract_map.md,abstract level
+F04,4,full texts reporting Kd,20,analysis/EVIDENCE_MAP.md,full-text level
+F05,0,abstracts reporting a linker,82,analysis/abstract_map.md,abstract level
+F06,5,full texts mentioning a linker,20,analysis/EVIDENCE_MAP.md,mention only
+F07,0,full texts with a linker-length Kd ladder,20,analysis/EVIDENCE_MAP.md,none
+F08,0,abstracts reporting %ID/g,82,analysis/abstract_map.md,abstract level
+F09,2,full texts reporting %ID/g,20,analysis/EVIDENCE_MAP.md,"1 intravesical, 1 other"
+F10,8,full texts mentioning tumour growth inhibition,20,analysis/EVIDENCE_MAP.md,language
+F11,2,full texts stating a numeric % inhibition,20,analysis/EVIDENCE_MAP.md,89 (~90% tumour growth inhibition); 187 (84/40/20% cell inhibition)
+F12,4,abstracts mentioning immunostimulation,82,analysis/abstract_map.md,abstract level
+F13,9,full texts with immune readouts,20,analysis/EVIDENCE_MAP.md,full-text level
+F14,2,abstracts mentioning ligand spacing,82,analysis/abstract_map.md,abstract level
+F15,5,full texts mentioning ligand spacing,20,analysis/EVIDENCE_MAP.md,full-text level
+F16,20,full texts reporting size in nm,20,analysis/EVIDENCE_MAP.md,size mentioned
+F17,8,abstracts reporting size in nm,82,analysis/abstract_map.md,abstract level
+F18,283,free aptamer Kd (nM),1,refs/fulltext/81.txt,"single study, single target"
+F19,145,displayed aptamer Kd (nM),1,refs/fulltext/81.txt,"same study, 5-nt poly-A linker"
+F20,28,included records with L1 full text,81,refs/oa_probe.csv,34.6%
+F21,313,unique records after de-duplication,1029,raw/dedup.jsonl,69.6% removed
+F22,85,records included after screening,313,screening/ai.jsonl,27.2%
+F23,2,abstracts mentioning computational methods,82,analysis/abstract_map.md,abstract level
+F24,1,full texts pairing computation with experiment,20,analysis/EVIDENCE_MAP.md,GaMD study
+F26,84,cell inhibition (%) with 1 SL2B aptamer vs 40% (2) and 20% (3),1,refs/fulltext/187.txt,"HT-29, equal aptamer concentration"
+F25,6,studies where the highest-valency construct was not the best,8,analysis/EVIDENCE_MAP.md,exceptions: 10.3389/fgene.2023.1170260 (geometry confound) and 10.2147/ijn.s132929 (30Apt-6 best in a 2x2 stoichiometry x spacing design)
+F27,3,spacing values tested (nm) with significant difference,1,refs/fulltext/171.txt,"3 vs 6 nm at 30 aptamers, p<0.001, K299"
+F28,4,abstracts mentioning half-life/clearance,82,analysis/abstract_map.md,abstract level
+F29,8,abstracts with fold-change values,82,analysis/abstract_map.md,abstract level
+F30,20,abstracts with an explicit comparator,82,analysis/abstract_map.md,abstract level
+F31,5,full texts mentioning half-life/clearance,20,analysis/EVIDENCE_MAP.md,full-text level
+F32,8,full texts with fold-change values,20,analysis/EVIDENCE_MAP.md,full-text level
+F33,8,full texts with an explicit comparator,20,analysis/EVIDENCE_MAP.md,full-text level
+F34,31,abstracts mentioning uptake/binding,82,analysis/abstract_map.md,abstract level
+F35,8,full texts measuring uptake/binding,20,analysis/EVIDENCE_MAP.md,full-text level
+F36,22,abstracts mentioning valency/multivalency,82,analysis/abstract_map.md,abstract level
+F37,10,full texts mentioning valency,20,analysis/EVIDENCE_MAP.md,full-text level
+F38,22,abstracts mentioning serum stability,82,analysis/abstract_map.md,abstract level
+F39,6,full texts mentioning serum stability,20,analysis/EVIDENCE_MAP.md,full-text level
+F40,20,full texts mentioning biodistribution,20,analysis/EVIDENCE_MAP.md,full-text level
+F41,11,full texts mentioning biodistribution,20,analysis/EVIDENCE_MAP.md,full-text level
+F42,7,abstracts mentioning biodistribution,82,analysis/abstract_map.md,abstract level
+F43,41,included abstracts naming a cancer type,82,analysis/fig6_composition.md,abstract level
+F44,26,included abstracts naming no scaffold family,82,analysis/fig6_composition.md,abstract level
+F45,1,comparisons exceeding |z|>=1.96 in the OA-bias test,14,analysis/abstract_map.md,B vs C on 14 constructs
+F46,2,abstracts where the numeric % inhibition is stated,82,analysis/abstract_map.md,abstract level
+F47,5,abstracts mentioning tumour growth inhibition,82,analysis/abstract_map.md,abstract level
+F48,38,records built on tetrahedral or origami scaffolds,82,analysis/fig6_composition.md,21 + 17
+F49,129,include-or-uncertain records reviewed at adjudication,129,screening/agreement.json,"all retained, 0 changed"
+F50,99,auto-exclusions accepted as recorded,184,screening/agreement.json,confidence >= 0.9

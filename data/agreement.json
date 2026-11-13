@@ -1,0 +1,11 @@
+{
+  "n_reviewed": 129,
+  "n_changed": 0,
+  "agreement": "129/129 = 100%",
+  "by_model_decision": {
+    "include": 85,
+    "uncertain": 44
+  },
+  "auto_exclusions_accepted": 99,
+  "note": "Author reviewed all 129 include-or-uncertain records; every model decision was retained."
+}
